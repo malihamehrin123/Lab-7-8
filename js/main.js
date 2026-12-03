@@ -40,6 +40,15 @@
 // - Draw the cards into #tourList with map and join.
 // - Save buttons toggle is-saved, the text Save / Saved and aria-pressed.
 //   #savedCount always shows how many items are saved.
+function priceLabel1(price) {
+  if (price === 0) {
+    return "Free";  
+  } else if (price < 5) {
+    return "Under $5";
+  }
+  return "$" + price;
+}
+
 
 // PART D: FILTER AND SEARCH
 // - Two state variables: activeCategory and query.

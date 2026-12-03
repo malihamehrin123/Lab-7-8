@@ -61,6 +61,8 @@ function cardHTML(item) {
 }
 
 // - Draw the cards into #tourList with map and join.
+const tourList = document.querySelector("#tourList");
+tourList.innerHTML = items.map(cardHTML).join("");
 
 // - Save buttons toggle is-saved, the text Save / Saved and aria-pressed.
 //   #savedCount always shows how many items are saved.
